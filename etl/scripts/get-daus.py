@@ -1,5 +1,5 @@
 """
-Get and print all DAUs from Solana.FM since 2022-01-01 till yesterday in CSV format
+Get and print all DAUs from Solana.FM since 2022-01-01 till yesterday
 """
 import json
 from datetime import datetime, timedelta
