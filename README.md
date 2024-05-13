@@ -1,6 +1,6 @@
 # ![Logo](logo.jpg "Solplorer") Solplorer
 
-## https://solplorer.org
+## https://solplorer.vercel.app
 
 The independent and open-source [Solana blockchain](https://solana.com) explorer
 
